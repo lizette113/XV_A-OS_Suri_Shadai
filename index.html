@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis XV | Suri Shadai</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Parisienne&family=Pinyon+Script&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+
+<div id="start-screen">
+    <div id="start-screen-stars"></div>
+    <button onclick="startExperience()" class="start-btn">
+        ✨ Abrir invitación ✨
+    </button>
+</div>
+
+
+<iframe 
+    id="musicPlayer"
+    width="0"
+    height="0"
+    src=""
+    frameborder="0"
+    allow="autoplay; encrypted-media"
+    allowfullscreen>
+</iframe>
+
+<body>
+
+    <div class="mobile-wrapper">
+        <div id="stars-bg"></div>
+
+        <div class="content-layer">
+
+            <div class="floral-adorn top-left-ornament parallax-ornament parallax-item" data-speed="0.3"></div>
+            <div class="floral-adorn top-right-ornament parallax-ornament parallax-item" data-speed="0.3"></div>
+
+            <img src="imgs/tiara.png" alt="Tiara" class="tiara-icon reveal delay-1 parallax-item" data-speed="0.1">
+
+            <div class="fifteen-block reveal delay-2 parallax-item" data-speed="0.15">
+                <span class="number-15">15</span>
+                <span class="cursive-overlay">Mis Quince</span>
+            </div>
+
+            <h1 class="main-name reveal delay-3 parallax-item" data-speed="0.05">SURI SHADAI</h1>
+
+            <p class="special-quote reveal parallax-item" data-speed="0.12">
+                Hay momentos que se guardan en el corazón.<br>
+                Por esa razón, quiero que compartas este día especial conmigo.
+            </p>
+
+            <div class="date-block parallax-date-entry parallax-item" data-speed="0.08">
+                <div class="date-framed-layout">
+
+                    <div class="framed-side">
+                        <span class="framed-side-text">SÁBADO</span>
+                    </div>
+
+                    <div class="framed-center">
+                        <span class="framed-small">JUNIO</span>
+                        <span class="framed-number">20</span>
+                        <span class="framed-small">2026</span>
+                    </div>
+
+                    <div class="framed-side">
+                        <span class="framed-side-text">18:00 HRS</span>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CONTADOR DE TIEMPO -->
+             <p class="countdown-title">Faltan</p>
+
+            <div class="countdown-container reveal delay-1 parallax-item" data-speed="0.08">
+                <div class="countdown-frame">
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="days">00</div>
+                        <div class="countdown-label">DÍAS</div>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="hours">00</div>
+                        <div class="countdown-label">HORAS</div>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="minutes">00</div>
+                        <div class="countdown-label">MINUTOS</div>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="seconds">00</div>
+                        <div class="countdown-label">SEGUNDOS</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="arches-wrapper">
+
+            <div class="white-arch reveal parallax-up parallax-item" data-speed="0.02">
+
+                <div class="family-section reveal parallax-item" data-speed="0.04">
+                    <p class="family-cursive">En compañía de...</p>
+                    <div class="parents-block">
+                        <span class="family-label">MIS PADRES</span>
+                        <span class="family-names">Feliciana Granados Rodríguez<br>Vicente Bautista Lara</span>
+                    </div>
+
+                    <div class="godparent-block">
+                        <span class="family-label">MI MADRINA</span>
+                        <span class="family-names">Dalia Ortiz Granados</span>
+                    </div>
+                </div>
+
+                <div class="gold-divider"></div>
+                <p class="family-labels">CEREMONIA RELIGIOSA</p>
+                <i class="fa-solid fa-church arch-icon"></i>
+                    <h2 class="arch-title">Parroquia La Divina Providencia</h2>
+                   <p class="arch-time">A LAS 18:00 HRS</p>
+               <a href="https://maps.app.goo.gl/JHY2bwMxhZc7vVvb8?g_st=iw" 
+                    class="btn-gold" 
+                    target="_blank">
+                     MAPA
+                </a>
+            </div>
+            <div class="white-arch arch-secondary reveal parallax-up parallax-item delay-2" data-speed="0.02">
+                <p class="family-label">RECEPCIÓN</p>
+                <i class="fa-solid fa-champagne-glasses arch-icon"></i>
+                <h2 class="arch-title">Salón Macros Ejecutivo</h2>
+                <p class="arch-time">A LAS 19:00 HRS</p>
+            <a href="https://maps.app.goo.gl/t9Cq8pMXLjVJ4evY8?g_st=iw" 
+                class="btn-gold" 
+                target="_blank">
+                MAPA
+            </a> 
+            
+         </div>
+          
+            <div class="rsvp-container reveal" data-speed="0">
+                <p class="rsvp-message">
+                Tu presencia será el mejor regalo.<br>
+                Espero contar con tu compañía en este día inolvidable.
+            </p>
+            <a href="https://wa.me/5630114830" class="btn-whatsapp" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> Confirmar Asistencia</a>
+            </div>
+
+        </div>
+    </div> 
+
+    <script src="script.js"></script>
+
+    <audio id="music" loop>
+    <source src="../music.mp3" type="audio/mpeg">
+    </audio>
+</body>
+
+</html>
